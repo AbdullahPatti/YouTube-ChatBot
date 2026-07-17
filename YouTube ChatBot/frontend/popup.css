@@ -1,0 +1,40 @@
+body {
+  background: #ffffff;
+  color: #172033;
+  font-family: Inter, Roboto, Arial, sans-serif;
+  margin: 0;
+  width: 280px;
+}
+
+main {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+}
+
+h1 {
+  color: #111827;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 1.25;
+  margin: 0;
+}
+
+p {
+  color: #526173;
+  font-size: 13px;
+  line-height: 1.45;
+  margin: 0;
+}
+
+#detail {
+  color: #64748b;
+  font-size: 12px;
+}
+
+a {
+  color: #0f766e;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}

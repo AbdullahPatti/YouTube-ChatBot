@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Caption Chat",
+  "version": "1.0.0",
+  "description": "Ask questions about the English captions of the YouTube video you are watching.",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "http://localhost/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://youtube.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "YouTube Caption Chat",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html"
+}
